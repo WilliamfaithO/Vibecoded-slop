@@ -1786,3 +1786,11 @@ Vibe Check at: 2026-03-22 18:00:21.892465
 | 🧠 **Research** | **MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses**: As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark... | [Read Paper](https://arxiv.org/abs/2611.37957v1) |
 | 💼 **Lead** | **HIRO Industries**: No description provided. | [Visit Site](https://hiroindustries.com) |
 
+
+### ⚡ Pulse Log: 2026-12-03 08:35 UTC
+| Category | Insight & Intelligence | Action |
+| :--- | :--- | :--- |
+| 🔥 **Trend** | API Error / Rate Limit | N/A |
+| 🧠 **Research** | **Grounded Policy Learning for Computer Use Agents**: Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict th... | [Read Paper](https://arxiv.org/abs/2612.04357v1) |
+| 💼 **Lead** | **Infinilearn**: No description provided. | [Visit Site](http://infinilearn.com) |
+
