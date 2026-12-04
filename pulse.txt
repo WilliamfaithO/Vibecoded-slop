@@ -1794,3 +1794,11 @@ Vibe Check at: 2026-03-22 18:00:21.892465
 | 🧠 **Research** | **Grounded Policy Learning for Computer Use Agents**: Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict th... | [Read Paper](https://arxiv.org/abs/2612.04357v1) |
 | 💼 **Lead** | **Infinilearn**: No description provided. | [Visit Site](http://infinilearn.com) |
 
+
+### ⚡ Pulse Log: 2026-12-04 15:36 UTC
+| Category | Insight & Intelligence | Action |
+| :--- | :--- | :--- |
+| 🔥 **Trend** | API Error / Rate Limit | N/A |
+| 🧠 **Research** | **Agentic Geometric Perception**: AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether fee... | [Read Paper](https://arxiv.org/abs/2612.06322v1) |
+| 💼 **Lead** | **Infinilearn**: No description provided. | [Visit Site](http://infinilearn.com) |
+
