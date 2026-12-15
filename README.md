@@ -22,12 +22,21 @@ The Heartbeat Engine automatically updates the log every morning.
 
 <!-- PULSE_START -->
 
+### ⚡ Pulse Log: 2026-12-15 03:05 UTC
+| Category | Insight & Intelligence | Action |
+| :--- | :--- | :--- |
+| 🔥 **Trend** | API Error / Rate Limit | N/A |
+| 🧠 **Research** | **Light the Corners: Slot-Memories Control Information Highways over Loops**: Standard Transformers process every input through a fixed-depth stack, but harder problems or complex physical dynamics may require multiple iterations to reach a solution. Looped Transformers enable this by repeatedly applying shared layers to hidden states before making a final prediction. However, plain loops lack explicit control over what information to retain or update across iterations, leading to residual-state explosion. Moreover, they l... | [Read Paper](https://arxiv.org/abs/2612.19736v1) |
+| 💼 **Lead** | **Infinilearn**: No description provided. | [Visit Site](http://infinilearn.com) |
+
+
 ### ⚡ Pulse Log: 2026-12-13 22:29 UTC
 | Category | Insight & Intelligence | Action |
 | :--- | :--- | :--- |
 | 🔥 **Trend** | API Error / Rate Limit | N/A |
 | 🧠 **Research** | **MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search**: Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues ... | [Read Paper](https://arxiv.org/abs/2612.17347v1) |
 | 💼 **Lead** | **Infinilearn**: No description provided. | [Visit Site](http://infinilearn.com) |
+
 
 
 ### ⚡ Pulse Log: 2026-12-12 22:52 UTC
@@ -71,15 +80,6 @@ The Heartbeat Engine automatically updates the log every morning.
 | :--- | :--- | :--- |
 | 🔥 **Trend** | API Error / Rate Limit | N/A |
 | 🧠 **Research** | **EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders**: Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion la... | [Read Paper](https://arxiv.org/abs/2612.11716v1) |
-| 💼 **Lead** | **Infinilearn**: No description provided. | [Visit Site](http://infinilearn.com) |
-
-
-
-### ⚡ Pulse Log: 2026-12-07 20:26 UTC
-| Category | Insight & Intelligence | Action |
-| :--- | :--- | :--- |
-| 🔥 **Trend** | API Error / Rate Limit | N/A |
-| 🧠 **Research** | **AOPSI: Assisted On-Policy Self-Improvement for World Action Models**: Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose t... | [Read Paper](https://arxiv.org/abs/2612.07980v1) |
 | 💼 **Lead** | **Infinilearn**: No description provided. | [Visit Site](http://infinilearn.com) |
 
 <!-- PULSE_END -->
