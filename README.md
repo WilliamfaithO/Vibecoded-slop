@@ -22,12 +22,21 @@ The Heartbeat Engine automatically updates the log every morning.
 
 <!-- PULSE_START -->
 
+### ⚡ Pulse Log: 2026-12-18 13:33 UTC
+| Category | Insight & Intelligence | Action |
+| :--- | :--- | :--- |
+| 🔥 **Trend** | API Error / Rate Limit | N/A |
+| 🧠 **Research** | **Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring**: Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedba... | [Read Paper](https://arxiv.org/abs/2612.29444v1) |
+| 💼 **Lead** | **Infinilearn**: No description provided. | [Visit Site](http://infinilearn.com) |
+
+
 ### ⚡ Pulse Log: 2026-12-17 13:56 UTC
 | Category | Insight & Intelligence | Action |
 | :--- | :--- | :--- |
 | 🔥 **Trend** | API Error / Rate Limit | N/A |
 | 🧠 **Research** | **Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis**: The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic lea... | [Read Paper](https://arxiv.org/abs/2612.27231v1) |
 | 💼 **Lead** | **Infinilearn**: No description provided. | [Visit Site](http://infinilearn.com) |
+
 
 
 ### ⚡ Pulse Log: 2026-12-16 17:44 UTC
@@ -67,15 +76,6 @@ The Heartbeat Engine automatically updates the log every morning.
 
 
 ### ⚡ Pulse Log: 2026-12-12 22:52 UTC
-| Category | Insight & Intelligence | Action |
-| :--- | :--- | :--- |
-| 🔥 **Trend** | API Error / Rate Limit | N/A |
-| 🧠 **Research** | **MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search**: Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues ... | [Read Paper](https://arxiv.org/abs/2612.17347v1) |
-| 💼 **Lead** | **Infinilearn**: No description provided. | [Visit Site](http://infinilearn.com) |
-
-
-
-### ⚡ Pulse Log: 2026-12-12 00:04 UTC
 | Category | Insight & Intelligence | Action |
 | :--- | :--- | :--- |
 | 🔥 **Trend** | API Error / Rate Limit | N/A |
