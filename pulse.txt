@@ -1938,3 +1938,11 @@ Vibe Check at: 2026-03-22 18:00:21.892465
 | 🧠 **Research** | **AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning**: While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challengi... | [Read Paper](https://arxiv.org/abs/2612.31345v1) |
 | 💼 **Lead** | **Infinilearn**: No description provided. | [Visit Site](http://infinilearn.com) |
 
+
+### ⚡ Pulse Log: 2026-12-22 14:44 UTC
+| Category | Insight & Intelligence | Action |
+| :--- | :--- | :--- |
+| 🔥 **Trend** | API Error / Rate Limit | N/A |
+| 🧠 **Research** | **Atlas: Persistent Spatial Memory for Map-Grounded World Generation**: Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the w... | [Read Paper](https://arxiv.org/abs/2612.35528v1) |
+| 💼 **Lead** | **Infinilearn**: No description provided. | [Visit Site](http://infinilearn.com) |
+
