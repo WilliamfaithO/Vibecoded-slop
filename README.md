@@ -22,12 +22,21 @@ The Heartbeat Engine automatically updates the log every morning.
 
 <!-- PULSE_START -->
 
+### ⚡ Pulse Log: 2026-12-24 14:35 UTC
+| Category | Insight & Intelligence | Action |
+| :--- | :--- | :--- |
+| 🔥 **Trend** | API Error / Rate Limit | N/A |
+| 🧠 **Research** | **Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work**: Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the o... | [Read Paper](https://arxiv.org/abs/2612.39769v1) |
+| 💼 **Lead** | **SESA**: No description provided. | [Visit Site](https://www.usesesa.com/) |
+
+
 ### ⚡ Pulse Log: 2026-12-23 14:35 UTC
 | Category | Insight & Intelligence | Action |
 | :--- | :--- | :--- |
 | 🔥 **Trend** | API Error / Rate Limit | N/A |
 | 🧠 **Research** | **Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies**: Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined demographic bias and mitigation, integrated evaluations across model architectures, demograph... | [Read Paper](https://arxiv.org/abs/2612.37735v1) |
 | 💼 **Lead** | **SESA**: No description provided. | [Visit Site](https://www.usesesa.com/) |
+
 
 
 ### ⚡ Pulse Log: 2026-12-22 14:44 UTC
@@ -71,15 +80,6 @@ The Heartbeat Engine automatically updates the log every morning.
 | :--- | :--- | :--- |
 | 🔥 **Trend** | API Error / Rate Limit | N/A |
 | 🧠 **Research** | **Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring**: Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedba... | [Read Paper](https://arxiv.org/abs/2612.29444v1) |
-| 💼 **Lead** | **Infinilearn**: No description provided. | [Visit Site](http://infinilearn.com) |
-
-
-
-### ⚡ Pulse Log: 2026-12-17 13:56 UTC
-| Category | Insight & Intelligence | Action |
-| :--- | :--- | :--- |
-| 🔥 **Trend** | API Error / Rate Limit | N/A |
-| 🧠 **Research** | **Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis**: The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic lea... | [Read Paper](https://arxiv.org/abs/2612.27231v1) |
 | 💼 **Lead** | **Infinilearn**: No description provided. | [Visit Site](http://infinilearn.com) |
 
 <!-- PULSE_END -->
