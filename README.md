@@ -22,12 +22,21 @@ The Heartbeat Engine automatically updates the log every morning.
 
 <!-- PULSE_START -->
 
+### ⚡ Pulse Log: 2026-12-28 17:26 UTC
+| Category | Insight & Intelligence | Action |
+| :--- | :--- | :--- |
+| 🔥 **Trend** | API Error / Rate Limit | N/A |
+| 🧠 **Research** | **WorldShop: Training-Free Scene Editing for Interactive World Models**: Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldSh... | [Read Paper](https://arxiv.org/abs/2612.41455v1) |
+| 💼 **Lead** | **SESA**: No description provided. | [Visit Site](https://www.usesesa.com/) |
+
+
 ### ⚡ Pulse Log: 2026-12-26 13:55 UTC
 | Category | Insight & Intelligence | Action |
 | :--- | :--- | :--- |
 | 🔥 **Trend** | API Error / Rate Limit | N/A |
 | 🧠 **Research** | **WorldShop: Training-Free Scene Editing for Interactive World Models**: Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldSh... | [Read Paper](https://arxiv.org/abs/2612.41455v1) |
 | 💼 **Lead** | **SESA**: No description provided. | [Visit Site](https://www.usesesa.com/) |
+
 
 
 ### ⚡ Pulse Log: 2026-12-25 14:28 UTC
@@ -71,15 +80,6 @@ The Heartbeat Engine automatically updates the log every morning.
 | :--- | :--- | :--- |
 | 🔥 **Trend** | API Error / Rate Limit | N/A |
 | 🧠 **Research** | **AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning**: While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challengi... | [Read Paper](https://arxiv.org/abs/2612.31345v1) |
-| 💼 **Lead** | **Infinilearn**: No description provided. | [Visit Site](http://infinilearn.com) |
-
-
-
-### ⚡ Pulse Log: 2026-12-20 12:59 UTC
-| Category | Insight & Intelligence | Action |
-| :--- | :--- | :--- |
-| 🔥 **Trend** | API Error / Rate Limit | N/A |
-| 🧠 **Research** | **Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring**: Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedba... | [Read Paper](https://arxiv.org/abs/2612.29444v1) |
 | 💼 **Lead** | **Infinilearn**: No description provided. | [Visit Site](http://infinilearn.com) |
 
 <!-- PULSE_END -->
