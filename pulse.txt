@@ -1986,3 +1986,11 @@ Vibe Check at: 2026-03-22 18:00:21.892465
 | 🧠 **Research** | **WorldShop: Training-Free Scene Editing for Interactive World Models**: Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldSh... | [Read Paper](https://arxiv.org/abs/2612.41455v1) |
 | 💼 **Lead** | **SESA**: No description provided. | [Visit Site](https://www.usesesa.com/) |
 
+
+### ⚡ Pulse Log: 2026-12-29 15:33 UTC
+| Category | Insight & Intelligence | Action |
+| :--- | :--- | :--- |
+| 🔥 **Trend** | API Error / Rate Limit | N/A |
+| 🧠 **Research** | **Reelvolve: Recursively Self-Evolving Code-Video Agents**: Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what... | [Read Paper](https://arxiv.org/abs/2612.45391v1) |
+| 💼 **Lead** | **Archean Sciences**: No description provided. | [Visit Site](https://archean.bio/) |
+
