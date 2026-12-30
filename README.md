@@ -22,12 +22,21 @@ The Heartbeat Engine automatically updates the log every morning.
 
 <!-- PULSE_START -->
 
+### ⚡ Pulse Log: 2026-12-30 14:50 UTC
+| Category | Insight & Intelligence | Action |
+| :--- | :--- | :--- |
+| 🔥 **Trend** | API Error / Rate Limit | N/A |
+| 🧠 **Research** | **Bridging Perceptual and Analytic Dynamics via Function Alignment**: Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ ... | [Read Paper](https://arxiv.org/abs/2612.47187v1) |
+| 💼 **Lead** | **Archean Sciences**: No description provided. | [Visit Site](https://archean.bio/) |
+
+
 ### ⚡ Pulse Log: 2026-12-29 15:33 UTC
 | Category | Insight & Intelligence | Action |
 | :--- | :--- | :--- |
 | 🔥 **Trend** | API Error / Rate Limit | N/A |
 | 🧠 **Research** | **Reelvolve: Recursively Self-Evolving Code-Video Agents**: Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what... | [Read Paper](https://arxiv.org/abs/2612.45391v1) |
 | 💼 **Lead** | **Archean Sciences**: No description provided. | [Visit Site](https://archean.bio/) |
+
 
 
 ### ⚡ Pulse Log: 2026-12-28 17:26 UTC
@@ -72,15 +81,6 @@ The Heartbeat Engine automatically updates the log every morning.
 | 🔥 **Trend** | API Error / Rate Limit | N/A |
 | 🧠 **Research** | **Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies**: Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined demographic bias and mitigation, integrated evaluations across model architectures, demograph... | [Read Paper](https://arxiv.org/abs/2612.37735v1) |
 | 💼 **Lead** | **SESA**: No description provided. | [Visit Site](https://www.usesesa.com/) |
-
-
-
-### ⚡ Pulse Log: 2026-12-22 14:44 UTC
-| Category | Insight & Intelligence | Action |
-| :--- | :--- | :--- |
-| 🔥 **Trend** | API Error / Rate Limit | N/A |
-| 🧠 **Research** | **Atlas: Persistent Spatial Memory for Map-Grounded World Generation**: Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the w... | [Read Paper](https://arxiv.org/abs/2612.35528v1) |
-| 💼 **Lead** | **Infinilearn**: No description provided. | [Visit Site](http://infinilearn.com) |
 
 <!-- PULSE_END -->
 
