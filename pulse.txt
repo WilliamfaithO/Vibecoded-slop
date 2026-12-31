@@ -2002,3 +2002,11 @@ Vibe Check at: 2026-03-22 18:00:21.892465
 | 🧠 **Research** | **Bridging Perceptual and Analytic Dynamics via Function Alignment**: Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ ... | [Read Paper](https://arxiv.org/abs/2612.47187v1) |
 | 💼 **Lead** | **Archean Sciences**: No description provided. | [Visit Site](https://archean.bio/) |
 
+
+### ⚡ Pulse Log: 2026-12-31 15:00 UTC
+| Category | Insight & Intelligence | Action |
+| :--- | :--- | :--- |
+| 🔥 **Trend** | API Error / Rate Limit | N/A |
+| 🧠 **Research** | **AnthroVLA: Towards Human-Like Whole-Body Intelligence**: Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system ... | [Read Paper](https://arxiv.org/abs/2612.49157v1) |
+| 💼 **Lead** | **Archean Sciences**: No description provided. | [Visit Site](https://archean.bio/) |
+

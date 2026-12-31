@@ -22,12 +22,21 @@ The Heartbeat Engine automatically updates the log every morning.
 
 <!-- PULSE_START -->
 
+### ⚡ Pulse Log: 2026-12-31 15:00 UTC
+| Category | Insight & Intelligence | Action |
+| :--- | :--- | :--- |
+| 🔥 **Trend** | API Error / Rate Limit | N/A |
+| 🧠 **Research** | **AnthroVLA: Towards Human-Like Whole-Body Intelligence**: Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system ... | [Read Paper](https://arxiv.org/abs/2612.49157v1) |
+| 💼 **Lead** | **Archean Sciences**: No description provided. | [Visit Site](https://archean.bio/) |
+
+
 ### ⚡ Pulse Log: 2026-12-30 14:50 UTC
 | Category | Insight & Intelligence | Action |
 | :--- | :--- | :--- |
 | 🔥 **Trend** | API Error / Rate Limit | N/A |
 | 🧠 **Research** | **Bridging Perceptual and Analytic Dynamics via Function Alignment**: Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ ... | [Read Paper](https://arxiv.org/abs/2612.47187v1) |
 | 💼 **Lead** | **Archean Sciences**: No description provided. | [Visit Site](https://archean.bio/) |
+
 
 
 ### ⚡ Pulse Log: 2026-12-29 15:33 UTC
@@ -71,15 +80,6 @@ The Heartbeat Engine automatically updates the log every morning.
 | :--- | :--- | :--- |
 | 🔥 **Trend** | API Error / Rate Limit | N/A |
 | 🧠 **Research** | **Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work**: Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the o... | [Read Paper](https://arxiv.org/abs/2612.39769v1) |
-| 💼 **Lead** | **SESA**: No description provided. | [Visit Site](https://www.usesesa.com/) |
-
-
-
-### ⚡ Pulse Log: 2026-12-23 14:35 UTC
-| Category | Insight & Intelligence | Action |
-| :--- | :--- | :--- |
-| 🔥 **Trend** | API Error / Rate Limit | N/A |
-| 🧠 **Research** | **Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies**: Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined demographic bias and mitigation, integrated evaluations across model architectures, demograph... | [Read Paper](https://arxiv.org/abs/2612.37735v1) |
 | 💼 **Lead** | **SESA**: No description provided. | [Visit Site](https://www.usesesa.com/) |
 
 <!-- PULSE_END -->
